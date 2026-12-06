@@ -1,5 +1,7 @@
 # TableStack - studio website
- 
+
+The source of **[tablestackbd.com](https://tablestackbd.com)**, the website of TableStack, my Dhaka software company. We build websites and SEO for small and mid-size businesses, with tools added when the business needs them.
+
 Websites built around the way your business works. Websites first. Tools when needed.
 
 Built with **Next.js 16 (App Router) · TypeScript · Tailwind CSS 4 · anime.js 4**.
